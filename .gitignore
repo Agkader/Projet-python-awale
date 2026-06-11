@@ -1,0 +1,23 @@
+# --- Environnement Virtuel ---
+venv/
+.venv/
+env/
+
+# --- Fichiers temporaires de Python ---
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Fichiers système invisibles ---
+.DS_Store
+Thumbs.db
+
+# --- Fichiers de configuration des éditeurs ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
